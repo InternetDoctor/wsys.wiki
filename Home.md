@@ -55,7 +55,7 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 
 ## Sprint Planning
 
-
+详见WIKI文档中的Sprint1 Planning；Sprint2 Planning；Sprint3 Planning
 
 
 ## Tasks
