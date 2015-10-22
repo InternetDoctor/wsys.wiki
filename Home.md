@@ -1,10 +1,8 @@
 ## Welcome to the Home-Station wiki!
 
 
-## App name: Home-Station
-## Team
-# 网上医生
-
+## App name:  网上医生
+## Team   网上医生开发团队
 
 # Team members
 熊杰
