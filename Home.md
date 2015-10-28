@@ -110,6 +110,7 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 
 
 ## Communications
+面对面交流和微信联系以及QQ联系
 
 
 
@@ -124,8 +125,7 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 
 
 ## Tools
-
-
+ 电脑 MySQL Myeclipse  Eclipse 
 
 • List of tools for the project organized by Project Management, Technical and Communications tools • List all the tools
 
