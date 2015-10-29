@@ -53,8 +53,9 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 
 
 ## Sprint Planning
-
-详见WIKI文档中的Sprint1 Planning；Sprint2 Planning；Sprint3 Planning
+[scrum planning1](http://pan.baidu.com/s/1uR830) 
+[scrum planning2](http://pan.baidu.com/s/1ntAeiST) 
+[scrum planning3](http://pan.baidu.com/s/1mgnL9FU) 
 
 
 ## Tasks
@@ -78,7 +79,10 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 
 
 ## Scrum meetings
-详见wiki文档中的scrum meeting1,scrum meeting2,scrum meeting3
+[scrum meeting1](http://pan.baidu.com/s/1bnwlzQn) 
+[scrum meeting2](http://pan.baidu.com/s/1qWBZUnM) 
+
+[scrum meeting3](http://pan.baidu.com/s/1gdAqrXh) 
 
 ## Testing
 [testing file](http://pan.baidu.com/s/1c0v3yvQ)
