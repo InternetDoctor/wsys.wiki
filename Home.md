@@ -29,7 +29,7 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 
 
 ## software development inflection
-[Idea Proposal](http://pan.baidu.com/s/1kTKrFSz) 
+[software development inflecton](http://pan.baidu.com/s/1kTKrFSz) 
 
 
 
