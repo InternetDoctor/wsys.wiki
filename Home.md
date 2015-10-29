@@ -79,21 +79,7 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 
 
 ## Scrum meetings
-
-
-
-1.what did I accomplished since the last scrume?
-
-
-2.What will I do until next scrume?
-
-
-3.What obstacle are impeding my progess? 第一次scrum meeting（9月17）Demo & Retrospectives
-
-
-
-• Organized in inverse chronological order • Demo & Retrospectives 3 • Demo & Retrospectives 2 • Demo & Retrospectives 1 • …
-
+详见wiki文档中的scrum meeting1,scrum meeting2,scrum meeting3
 
 ## Testing
 
