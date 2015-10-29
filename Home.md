@@ -85,7 +85,7 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 
 
 
-• Link to bug reports organized by sprint o Sprint 1 o Sprint 2 o Sprint 2 o … • Reports on testing
+详见wiki文档中的测试文档
 
 
 ## Process description
