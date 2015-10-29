@@ -21,9 +21,7 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 [Idea Proposal](http://pan.baidu.com/s/1ntxmTHf) 
 •
 ## Product Backlog
-详见wiki文档之Product Backlog
-
-• Link to the issues labelled by ‘Product Backlog’
+[product  backlog](http://pan.baidu.com/s/1ntxmTHf)
 
 
 ## software development inflection
@@ -35,7 +33,7 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 
 [jiagou file](http://pan.baidu.com/s/1kTKrFSz)
 
-• Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
 
 
 ## Content
