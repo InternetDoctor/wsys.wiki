@@ -33,9 +33,9 @@ ProductOwner: 熊杰   ScrumMaster：许晓丹，韩莹莹，谢俊豪   Team me
 
 
 
-## Architecture &Design
+##架构文档
 
-
+[jiagou file](http://pan.baidu.com/s/1kTKrFSz)
 
 • Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
